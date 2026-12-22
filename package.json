@@ -1,0 +1,8 @@
+{
+  "name": "paul-thuva-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\start-local.ps1"
+  }
+}

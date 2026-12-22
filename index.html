@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Paul Thuva, a Computer Science graduate and web developer."
+    />
+    <title>Paul Thuva | Web Developer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#2f5148" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="nav-wrap">
+        <a class="brand" href="#home" aria-label="Paul Thuva home">
+          <span class="brand-mark">PT</span>
+          <span>Paul Thuva</span>
+        </a>
+
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="nav-cta" href="#contact">
+          Let's talk
+          <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Web developer · CS graduate</p>
+            <h1>
+              Building digital
+              <span>experiences</span>
+              that matter.
+            </h1>
+            <p class="hero-text">
+              I'm Paul, a Computer Science graduate and web developer focused on
+              creating clean, responsive, and thoughtful digital products.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#skills">
+                Explore my skills
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Paul Thuva profile photo">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="portrait">
+              <img
+                class="portrait-image"
+                src="assets/paul-thuva-avatar.jpg"
+                alt="Paul Thuva"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="floating-card code-card">
+              <span class="card-icon">&lt;/&gt;</span>
+              <div>
+                <strong>Developer</strong>
+                <small>Python · React</small>
+              </div>
+            </div>
+            <div class="floating-card degree-card">
+              <span class="card-icon">◆</span>
+              <div>
+                <strong>CS Graduate</strong>
+                <small>Computer Science</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section about-section" id="about">
+          <div class="section-heading">
+            <p class="section-kicker">About me</p>
+            <h2>Turning ideas into <span>useful products.</span></h2>
+          </div>
+          <div class="about-grid">
+            <p class="about-lead">
+              I enjoy building at the intersection of design and technology,
+              with a strong foundation in software development and problem-solving.
+            </p>
+            <div class="about-copy">
+              <p>
+                As a Computer Science graduate, I bring both technical knowledge
+                and a practical mindset to every project. I focus on writing
+                maintainable code and designing interfaces that feel intuitive.
+              </p>
+              <p>
+                I'm especially interested in full-stack web development, modern
+                JavaScript, and turning complex requirements into simple experiences.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section skills-section" id="skills">
+          <div class="section-heading horizontal">
+            <div>
+              <p class="section-kicker">What I use</p>
+              <h2>My <span>toolkit.</span></h2>
+            </div>
+            <p>Technologies I use to build reliable and engaging web experiences.</p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <span class="skill-number">01</span>
+              <div class="skill-icon python">Py</div>
+              <h3>Python</h3>
+              <p>Backend logic and application development.</p>
+            </article>
+            <article class="skill-card featured">
+              <span class="skill-number">02</span>
+              <div class="skill-icon react">⚛</div>
+              <h3>React</h3>
+              <p>Modern, component-based user interfaces.</p>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">03</span>
+              <div class="skill-icon javascript">JS</div>
+              <h3>JavaScript</h3>
+              <p>Interactive and dynamic web experiences.</p>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">04</span>
+              <div class="skill-icon database">DB</div>
+              <h3>MySQL & MongoDB</h3>
+              <p>Relational and document database systems.</p>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">05</span>
+              <div class="skill-icon markup">〈〉</div>
+              <h3>HTML & CSS</h3>
+              <p>Semantic structure and polished responsive design.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+          <div>
+            <p class="section-kicker">Get in touch</p>
+            <h2>Let's <span>connect.</span></h2>
+          </div>
+          <div class="contact-links">
+            <a class="contact-button" href="mailto:paulthuva4@gmail.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img">
+                  <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 8 8-6H4l8 6Zm0 2L4 9v8h16V9l-8 6Z"/>
+                </svg>
+              </span>
+              <span>
+                <small>Email me</small>
+                paulthuva4@gmail.com
+              </span>
+            </a>
+            <a class="contact-button" href="https://wa.me/254791984490" target="_blank" rel="noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img">
+                  <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .4 5.2.4 11.6c0 2.1.5 4.1 1.6 5.9L.2 24l6.7-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.7-5.2 11.7-11.6 0-3.1-1.3-6.1-3.6-8.6Zm-8.1 18.1c-1.7 0-3.4-.5-4.9-1.3l-.3-.2-4 .9 1.1-3.9-.2-.4a9.6 9.6 0 0 1-1.5-5.1c0-5.3 4.4-9.6 9.8-9.6 2.6 0 5 1 6.9 2.8a9.5 9.5 0 0 1 2.9 6.8c0 5.5-4.4 10-9.8 10Zm5.4-7.5c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.1-3.6-.3-.5.3-.5.8-1.7.1-.2 0-.4-.1-.6l-.9-2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.1-1.3-.1-.2-.3-.3-.6-.4Z"/>
+                </svg>
+              </span>
+              <span>
+                <small>Chat on WhatsApp</small>
+                0791984490
+              </span>
+            </a>
+            <a class="contact-button" href="https://github.com/Paul-coder01-dev" target="_blank" rel="noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img">
+                  <path d="M12 .7A11.5 11.5 0 0 0 8.4 23c.6.1.8-.2.8-.5v-2c-3.4.7-4.1-1.4-4.1-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.6-1.4-5.6-6A4.7 4.7 0 0 1 5.8 8c-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.5 4.6 18.5 4.9 18.5 4.9c.6 1.6.2 2.8.1 3.1a4.7 4.7 0 0 1 1.3 3.3c0 4.6-2.9 5.7-5.6 6 .4.4.8 1.1.8 2.2v3c0 .3.2.6.8.5A11.5 11.5 0 0 0 12 .7Z"/>
+                </svg>
+              </span>
+              <span>
+                <small>View my profile</small>
+                github.com/Paul-coder01-dev
+              </span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <a class="brand" href="#home">
+          <span class="brand-mark">PT</span>
+          <span>Paul Thuva</span>
+        </a>
+        <p>© <span id="year"></span> Paul Thuva. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://github.com/Paul-coder01-dev" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
